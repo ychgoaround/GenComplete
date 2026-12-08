@@ -23,7 +23,7 @@ We present GenComplete, which uses generative shape priors to complete real-worl
 
 ## 📅 Timeline
 
-✅ Paper release (06.12.2026)  
+✅ Paper release (08.12.2026)  
 ⬜ Code release (coming soon)
 
 ## 📖 Citation
